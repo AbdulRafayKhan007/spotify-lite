@@ -1,0 +1,11 @@
+# Railway config: build the API from the Dockerfile at the repo root.
+# The image CMD starts the server, so no start command is set here.
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+healthcheckPath = "/api/health"
+healthcheckTimeout = 120
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3
