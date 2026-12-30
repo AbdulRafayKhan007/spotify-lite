@@ -4,9 +4,9 @@ services:
   - type: web
     name: spotify-lite-api
     runtime: node
-    rootDir: server
-    buildCommand: npm ci --include=dev && npm run build
-    startCommand: npm start
+    # Build from the repo root so the API can import ../shared/types.ts.
+    buildCommand: cd server && npm ci --include=dev && npm run build
+    startCommand: cd server && npm start
     healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
