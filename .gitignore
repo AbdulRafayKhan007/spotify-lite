@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# local environment files
+.env
+.env.local
+!.env.example
+
+# local PostgreSQL data and build output
+server/.data/
+server/dist/
+mobile/dist/
+mobile/.expo/
+
+# packaged copies and build output
+*.zip
+
+# logs and OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+# Render Blueprint: creates a public HTTPS web service for the API.
+# Connect this repository in Render (New > Blueprint), then set DATABASE_URL.
+services:
+  - type: web
+    name: spotify-lite-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: "*"

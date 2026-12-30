@@ -1,0 +1,15 @@
+.git
+**/node_modules
+**/dist
+**/.expo
+server/.data
+**/.env
+**/.env.*
+!**/.env.example
+mobile
+screenshots
+*.zip
+*.pdf
+server/tests
+server/scripts
+*.log
