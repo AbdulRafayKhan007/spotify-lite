@@ -10,7 +10,7 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://your-api.onrender.com/api"
+        "EXPO_PUBLIC_API_URL": "https://spotify-lite-api-production.up.railway.app/api"
       }
     },
     "production": {
