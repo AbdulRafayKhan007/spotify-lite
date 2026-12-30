@@ -4,6 +4,7 @@ services:
   - type: web
     name: spotify-lite-api
     runtime: node
+    plan: free
     # Build from the repo root so the API can import ../shared/types.ts.
     buildCommand: cd server && npm ci --include=dev && npm run build
     startCommand: cd server && npm start
